@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "eAT7yQjpq5HpzJQ3UkrbK"
+uri = "file://signup-flow.pdf"
+type = "pdf"
+title = "Mobile Signup Flow — 5 Screens"
